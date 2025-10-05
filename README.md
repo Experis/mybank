@@ -2,6 +2,16 @@
 
 This application demonstrates the use of GitHub Copilot in developing a Spring Boot banking application. The project showcases how to effectively use GitHub Copilot with prompt engineering and instruction files placed in the `.gitlab` folder.
 
+
+## Branches
+These are the branches used in this repository. 
+- `main`: The main branch containing an application skeleton for the application with prompt and instruction files. 
+- `feature/account` : Added one account
+- `feature/demo` : The branch containing the code from the meetup demo.
+- `feature/jpa` : An example of a JPA entity and repository created by AI using a prompt.
+- `feature/openapi` : An example of an OpenAPI endpoint and controller created by AI using a prompt.
+- `feature/service` : An example of a service layer created by AI using a prompt.
+
 ## 🔗 Relevant Links
 
 - [Spring Boot](https://spring.io/projects/spring-boot)
